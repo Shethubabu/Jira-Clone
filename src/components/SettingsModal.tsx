@@ -26,7 +26,9 @@ const SettingsModal = ({ open, setOpen }: Props) => {
     const items = Array.from(states)
     const [reordered] = items.splice(result.source.index, 1)
     items.splice(result.destination.index, 0, reordered)
+    console.log(result)
     dispatch(reorderStates(items))
+    console.log("states :",states)
   }
 
   return (

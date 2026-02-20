@@ -16,6 +16,7 @@ const statesSlice = createSlice({
     addState: (state, action: PayloadAction<{ name: string; color: string }>) => {
       state.push({ id: uuid(), ...action.payload })
     },
+
     reorderStates: (_state, action: PayloadAction<State[]>) => {
       return action.payload
     },
